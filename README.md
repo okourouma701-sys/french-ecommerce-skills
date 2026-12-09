@@ -1,0 +1,35 @@
+# French E-commerce & Freelance Skills
+
+Agent skills (open `SKILL.md` standard) for selling and freelancing in France. They work with any compatible AI agent: Claude Code, Codex CLI, Cursor, Gemini CLI…
+
+Each skill follows French rules and never invents legal facts: missing information becomes a visible `[À COMPLÉTER]`.
+
+| Skill | What it does |
+|---|---|
+| [`fiche-produit-fr`](fiche-produit-fr/) | French product listings for Shopify & TikTok Shop: title, HTML description, SEO, social captions |
+| [`devis-factures-fr`](devis-factures-fr/) | Compliant French quotes and invoices for micro-entrepreneurs and artisans |
+| [`legendes-tiktok-fr`](legendes-tiktok-fr/) | French TikTok hooks, 15–25 s scripts, captions and hashtags, with ad-law checks |
+| [`conformite-boutique-fr`](conformite-boutique-fr/) | Legal audit of a French online shop + ready-to-paste CGV, mentions légales, withdrawal |
+
+## Install
+
+Copy a skill folder into your agent's skills directory, for example:
+
+```bash
+git clone https://github.com/okourouma701-sys/french-ecommerce-skills.git
+cp -r french-ecommerce-skills/devis-factures-fr ~/.claude/skills/
+```
+
+Each folder contains a `SKILL.md` and an `example.md` showing a real input and output.
+
+## Also on Agensi
+
+The skills are listed on the [Agensi marketplace](https://www.agensi.io/skills/french-product-listing-writer-for-shopify-tiktok).
+
+## Disclaimer
+
+The legal skills produce standard templates, not legal advice. Check the official pages (entreprendre.service-public.gouv.fr, economie.gouv.fr) for your situation.
+
+## Author
+
+Ousmane Kourouma — Python automation & e-commerce, France. [Malt profile](https://www.malt.fr/profile/ousmanekourouma)
