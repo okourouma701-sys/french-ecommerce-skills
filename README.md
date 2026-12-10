@@ -28,7 +28,8 @@ Install them in one click from the Agensi marketplace:
 
 - [French Product Listing Writer for Shopify & TikTok](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-product-listing-writer-for-shopify-tiktok&utm_source=github)
 - [French Quote & Invoice Writer (Micro-Entreprise)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-quote-invoice-writer-micro-entreprise&utm_source=github)
-- French TikTok hooks and French shop legal audit: in review, coming soon.
+- [French TikTok Hooks, Captions & Scripts That Sell](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-tiktok-hooks-captions-scripts-that-sell&utm_source=github)
+- [French Online Shop Legal Audit (CGV, Withdrawal)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-online-shop-legal-audit-cgv-withdrawal&utm_source=github)
 
 ## Disclaimer
 
