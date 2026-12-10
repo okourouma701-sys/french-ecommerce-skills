@@ -58,6 +58,9 @@ Use `<p>`, `<strong>`, `<ul><li>`, `<h3>` only. Keep it under ~180 words of body
 ### F. Checklist avant publication
 A short list of what the user still has to verify (photos matching every variant, real delivery delay, `[À COMPLÉTER]` fields, spelling of variant names).
 
+### G. Contrôle anti-copie
+Only when the user gave a supplier / manufacturer text as input (see §5). List every passage of the final pack that was kept too close to that text, with its rewritten version, or write "Aucune phrase reprise du texte fournisseur ✅".
+
 ## 3. Writing rules (French quality)
 
 - Write natively. Avoid calques from English: "Ce produit est parfait pour…" x3, "Élevez votre style", "Look no further" equivalents.
@@ -79,8 +82,23 @@ Add or keep these when they apply. They are not optional decoration:
 
 If the user's draft breaks one of these rules, fix it and say what you changed in one line.
 
-## 5. Output format
+## 5. Anti-copy check (supplier text)
 
-Return everything in one Markdown block per section (A–F) so the user can copy each part. Put the Shopify description in a fenced ```html block. Finish with one line offering variants (another tone, a shorter version, an English version).
+The supplier or manufacturer description is often what users paste in, and the same text is used by every other shop selling the product. A listing that repeats it word for word looks identical to competitors and gives a small shop no reason to be chosen.
+
+Before returning the pack, when a supplier / manufacturer text was provided:
+
+1. Compare every section you wrote (A–E) with that source text, including the French translation of an English or Chinese supplier text.
+2. Flag any passage that repeats **6 or more consecutive words** of the source (ignoring case and punctuation), or that is a sentence-by-sentence translation of it.
+3. Rewrite each flagged passage in your own words, around the customer's situation and the shop's tone. Keep the facts (materials, sizes, delays) exactly the same: only the wording changes.
+4. Report the result in section G: the original passage, then the new version.
+
+Short technical facts that cannot be phrased differently (e.g. "acier inoxydable 316L", a size, a model number) are not copying: leave them as they are and do not flag them.
+
+If the user can run code, the same check can be done by comparing 6-word sequences between the two texts.
+
+## 6. Output format
+
+Return everything in one Markdown block per section (A–G) so the user can copy each part. Put the Shopify description in a fenced ```html block. Finish with one line offering variants (another tone, a shorter version, an English version).
 
 See `example.md` for a complete filled example.

@@ -2,6 +2,8 @@
 
 **Infos fournies** : collier fin avec grande initiale ajourée, 26 lettres, acier inoxydable avec revêtement doré / doré rose / argenté, lettre ~3,5 × 2,5 cm, chaîne ~46 cm, 19,90 €, livraison suivie en France en 1 à 2 semaines, livraison offerte dès 19,90 €. Marque jeune, orientée TikTok → tutoiement. Pas un produit sur mesure (la lettre est une variante en stock).
 
+**Texte fournisseur collé par l'utilisateur** : « Fashion Women Initial Letter Necklace Gold Plated Stainless Steel Chain Jewelry Gift 26 Letters Hot Sale Free Shipping »
+
 ---
 
 ### A. Titre produit (Shopify)
@@ -65,3 +67,12 @@ Collier Initiale Ajourée en Acier – Lettre au Choix de A à Z
 - Délai de 1 à 2 semaines confirmé avec le fournisseur pour les commandes de décembre.
 - Le hashtag #noël2026 est à retirer après les fêtes.
 - Les 26 lettres × 3 finitions existent bien en variantes dans la boutique.
+
+### G. Contrôle anti-copie
+
+Texte fournisseur comparé avec les sections A à E (y compris sa traduction en français).
+
+- Aucune suite de 6 mots ou plus reprise du texte fournisseur ✅
+- Aucune phrase traduite mot à mot (« Collier lettre initiale femme plaqué or… » a été évité) ✅
+- « Gold Plated » n'a pas été traduit par « plaqué or » : la matière réelle est écrite « acier inoxydable, revêtement doré » (voir §4).
+- Faits conservés tels quels : acier inoxydable, 26 lettres.
