@@ -24,7 +24,11 @@ Each folder contains a `SKILL.md` and an `example.md` showing a real input and o
 
 ## Also on Agensi
 
-The skills are listed on the [Agensi marketplace](https://www.agensi.io/skills/french-product-listing-writer-for-shopify-tiktok).
+Install them in one click from the Agensi marketplace:
+
+- [French Product Listing Writer for Shopify & TikTok](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-product-listing-writer-for-shopify-tiktok&utm_source=github)
+- [French Quote & Invoice Writer (Micro-Entreprise)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-quote-invoice-writer-micro-entreprise&utm_source=github)
+- French TikTok hooks and French shop legal audit: in review, coming soon.
 
 ## Disclaimer
 
