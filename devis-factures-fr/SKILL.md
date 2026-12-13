@@ -1,6 +1,6 @@
 ---
 name: devis-factures-fr
-description: Writes compliant French quotes (devis) and invoices (factures) for micro-entrepreneurs, freelancers and artisans, with every mandatory mention, VAT-exemption wording and a pre-send checklist. Use when someone in France needs a devis, a facture, an avoir or a payment reminder.
+description: Writes compliant French quotes (devis) and invoices (factures) for micro-entrepreneurs, freelancers and artisans, with every mandatory mention, VAT-exemption wording and a pre-send checklist. Also turns a Shopify orders export into continuously numbered PDF invoices and credit notes. Use when someone in France needs a devis, a facture, an avoir, a payment reminder, or invoices for their Shopify sales.
 ---
 
 # Devis & factures FR — micro-entreprise
@@ -94,7 +94,30 @@ Return 3 blocks:
   3. Formal notice (mise en demeure), sent by registered letter.
 - **Customer of an online shop (B2C):** an invoice is required if the customer asks for it, and in any case for sales to professionals.
 
-## 7. Guardrails
+## 7. Shopify shop → invoices in bulk
+
+Use this when the user sells on Shopify and wants invoices for their orders. Explain the key point in one sentence: **the Shopify order number (#1001) is not a valid French invoice number**, because cancelled or unpaid orders leave gaps and orders are not always paid in creation order.
+
+Run `scripts/shopify_factures.py` (Python 3, needs `reportlab`: `pip install reportlab`).
+
+1. Ask the user for the orders export: Shopify Admin > Commandes > Exporter > "Toutes les commandes" > CSV.
+2. Copy `scripts/vendeur.exemple.json` to `vendeur.json` and fill it with the seller's details. Never invent the SIREN.
+3. Run a dry run first: `python scripts/shopify_factures.py commandes.csv --config vendeur.json --sortie factures --simulation`. Show the user the list it prints.
+4. Then run without `--simulation`. Output in the `factures/` folder:
+   - `pdf/F-AAAA-NNN.pdf` and `pdf/AV-AAAA-NNN.pdf`;
+   - `journal_ventes.csv` (every document issued);
+   - `ventes_par_jour.csv` (net daily totals, handy for the URSSAF declaration);
+   - `registre.json`: **the user must keep this file** and reuse the same `--sortie` folder every time. It holds the counter, so re-running never re-invoices an order and never skips a number.
+
+What the script does: invoices only paid orders, in payment order; skips orders cancelled before invoicing; adds shipping and discounts as lines; issues a credit note for each new refund; adds the B2B late-payment mentions when the order has a company name; refuses VAT-registered shops (franchise en base only).
+
+Tell the user: run it regularly (for example weekly, and right after a sale to a professional). Each invoice is dated the day it is created, never backdated; the sale/payment date appears on it separately. `ventes_par_jour.csv` groups sales by payment date.
+
+Read back any `⚠️` line the script prints and explain how to fix it: VAT calculated by Shopify (turn taxes off), totals that don't match (check the invoice), or a professional client (add their SIREN to the invoice).
+
+These are ordinary PDF invoices. They are **not** e-invoices under the 2027 reform (Factur-X/UBL/CII sent through a plateforme agréée). Say so if the user asks about the reform.
+
+## 8. Guardrails
 
 - Never invent a SIREN, a decennial insurance policy, or a VAT number. Leave a visible placeholder `[À COMPLÉTER]` instead.
 - Never charge VAT if the user is on franchise en base.
