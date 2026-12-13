@@ -7,7 +7,7 @@ Each skill follows French rules and never invents legal facts: missing informati
 | Skill | What it does |
 |---|---|
 | [`fiche-produit-fr`](fiche-produit-fr/) | French product listings for Shopify & TikTok Shop: title, HTML description, SEO, social captions |
-| [`devis-factures-fr`](devis-factures-fr/) | Compliant French quotes and invoices for micro-entrepreneurs and artisans |
+| [`devis-factures-fr`](devis-factures-fr/) | Compliant French quotes and invoices for micro-entrepreneurs and artisans + a script that turns a Shopify orders export into continuously numbered PDF invoices and credit notes |
 | [`legendes-tiktok-fr`](legendes-tiktok-fr/) | French TikTok hooks, 15–25 s scripts, captions and hashtags, with ad-law checks |
 | [`conformite-boutique-fr`](conformite-boutique-fr/) | Legal audit of a French online shop + ready-to-paste CGV, mentions légales, withdrawal |
 | [`sav-ecommerce-fr`](sav-ecommerce-fr/) | French customer-service replies: late or lost parcels, returns, defects, refunds, reviews — consumer law applied |
