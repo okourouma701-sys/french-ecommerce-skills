@@ -1,0 +1,15 @@
+{
+  "vendeur": {
+    "nom": "Prénom Nom",
+    "nom_commercial": "Nom de la boutique",
+    "adresse": ["12 rue Exemple", "75000 Paris"],
+    "siren": "[À COMPLÉTER]",
+    "immatriculation": "Dispensé d'immatriculation au RCS (inscrit au RNE)",
+    "email": "contact@exemple.fr",
+    "telephone": ""
+  },
+  "franchise_tva": true,
+  "mentions_supplementaires": [
+    "Droit de rétractation de 14 jours : voir les conditions générales de vente."
+  ]
+}
