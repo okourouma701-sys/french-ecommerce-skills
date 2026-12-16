@@ -31,6 +31,7 @@ Install them in one click from the Agensi marketplace:
 - [French Quote & Invoice Writer (Micro-Entreprise)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-quote-invoice-writer-micro-entreprise&utm_source=github)
 - [French TikTok Hooks, Captions & Scripts That Sell](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-tiktok-hooks-captions-scripts-that-sell&utm_source=github)
 - [French Online Shop Legal Audit (CGV, Withdrawal)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-online-shop-legal-audit-cgv-withdrawal&utm_source=github)
+- [French Customer Service Replies for E-commerce (SAV)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-customer-service-replies-for-e-commerce-sav&utm_source=github)
 
 ## Disclaimer
 
