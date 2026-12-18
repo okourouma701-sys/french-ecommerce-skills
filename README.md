@@ -33,6 +33,17 @@ Install them in one click from the Agensi marketplace:
 - [French Online Shop Legal Audit (CGV, Withdrawal)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-online-shop-legal-audit-cgv-withdrawal&utm_source=github)
 - [French Customer Service Replies for E-commerce (SAV)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-customer-service-replies-for-e-commerce-sav&utm_source=github)
 
+## Premium skills (on Agensi)
+
+These ones include tested Python scripts and example files. They are sold on Agensi, so their code is not in this repo.
+
+| | Skill | What it does |
+|---|---|---|
+| <img src="screenshots/unpaid-invoice-reminders.png" width="260"> | [Unpaid Invoice Reminders (EN/FR)](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/unpaid-invoice-reminders-en-fr&utm_source=github) | Reads your invoice spreadsheet, finds overdue invoices and prepares polite reminder emails in 3 steps |
+| <img src="screenshots/invoice-checker-2027.png" width="260"> | [French Invoice Checker 2027](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-invoice-checker-2027-factures-conformes&utm_source=github) | Checks French invoices for mandatory mentions and the new 2027 e-invoicing mentions, with a clear report |
+| <img src="screenshots/painting-quote.png" width="260"> | [Painting Quote from Measurements](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-painting-quote-measurement-devis-peinture-pdf&utm_source=github) | Turns room measurements into a French painting quote (devis peinture) in PDF |
+| <img src="screenshots/bulk-shopify-import.png" width="260"> | [Bulk Product Listings to Shopify CSV](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/skills/french-bulk-product-listings-to-shopify-csv&utm_source=github) | Turns a supplier file into French product listings ready to import into Shopify |
+
 ## Disclaimer
 
 The legal skills produce standard templates, not legal advice. Check the official pages (entreprendre.service-public.gouv.fr, economie.gouv.fr) for your situation.
